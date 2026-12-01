@@ -2,9 +2,9 @@ name: Update gold prices
 
 on:
   workflow_dispatch:
-  schedule:
+  #schedule:
     # Daily 02:45 UTC ≈ 08:30 NPT — Fenegosida publishes morning rates.
-    - cron: '45 2 * * *'
+    #- cron: '45 2 * * *'
 
 permissions:
   contents: write
