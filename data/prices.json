@@ -33064,5 +33064,16 @@
         "fine_gold_tola": "254500",
         "tejabi_gold_tola": "241775",
         "silver_tola": "3350"
+    },
+    {
+        "day": "22",
+        "month": "Mansir",
+        "year": "2083",
+        "fine_gold_gram": "218280",
+        "tejabi_gold_gram": "207366",
+        "silver_gram": "2860",
+        "fine_gold_tola": "254600",
+        "tejabi_gold_tola": "241870",
+        "silver_tola": "3335"
     }
 ]
