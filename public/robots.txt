@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goldmandu.chandanshakya.com.np/sitemap.xml
