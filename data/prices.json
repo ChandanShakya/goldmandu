@@ -33119,5 +33119,49 @@
         "fine_gold_tola": "252700",
         "tejabi_gold_tola": "240065",
         "silver_tola": "3205"
+    },
+    {
+        "day": "28",
+        "month": "Mansir",
+        "year": "2083",
+        "fine_gold_gram": "215105",
+        "tejabi_gold_gram": "204350",
+        "silver_gram": "2718",
+        "fine_gold_tola": "250900",
+        "tejabi_gold_tola": "238355",
+        "silver_tola": "3170"
+    },
+    {
+        "day": "29",
+        "month": "Mansir",
+        "year": "2083",
+        "fine_gold_gram": "213735",
+        "tejabi_gold_gram": "203048",
+        "silver_gram": "2658",
+        "fine_gold_tola": "249300",
+        "tejabi_gold_tola": "236835",
+        "silver_tola": "3100"
+    },
+    {
+        "day": "1",
+        "month": "Poush",
+        "year": "2083",
+        "fine_gold_gram": "214250",
+        "tejabi_gold_gram": "203538",
+        "silver_gram": "2679",
+        "fine_gold_tola": "249900",
+        "tejabi_gold_tola": "237405",
+        "silver_tola": "3125"
+    },
+    {
+        "day": "2",
+        "month": "Poush",
+        "year": "2083",
+        "fine_gold_gram": "214250",
+        "tejabi_gold_gram": "203538",
+        "silver_gram": "2700",
+        "fine_gold_tola": "249900",
+        "tejabi_gold_tola": "237405",
+        "silver_tola": "3150"
     }
 ]
