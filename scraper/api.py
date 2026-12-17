@@ -109,6 +109,11 @@ def fetch_year_minmax(ad_date_iso: str):
 def classify_rate_type(rate_type: str) -> str | None:
     """Map Nepali rateType label to a Values.json field name."""
     rt = rate_type or ""
+    # Tejabi rows (added by Fenegosida 2026-12-13, priced Rs 1) also
+    # contain "सुन" and would overwrite fine gold. Tejabi is derived
+    # via TEJABI_RATIO in build_record(), so ignore these rows.
+    if "तेजाबी" in rt:
+        return None
     if "चाँदी" in rt:
         return "silver_tola" if "तोला" in rt else "silver_gram"
     if "सुन" in rt:
