@@ -33295,5 +33295,16 @@
         "fine_gold_tola": "246900",
         "tejabi_gold_tola": "234555",
         "silver_tola": "3140"
+    },
+    {
+        "day": "17",
+        "month": "Poush",
+        "year": "2083",
+        "fine_gold_gram": "211165",
+        "tejabi_gold_gram": "200607",
+        "silver_gram": "2692",
+        "fine_gold_tola": "246300",
+        "tejabi_gold_tola": "233985",
+        "silver_tola": "3140"
     }
 ]
